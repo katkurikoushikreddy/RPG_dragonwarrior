@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "username": "Tejas",
+      "password": "$2b$10$RUrZdPa.WNdVSBd/T6ss3Ou6Q1eTz5S1ETgfoYPDj/Xe6suEKIjXu",
+      "gameState": {
+        "player": {
+          "hp": 100,
+          "gold": 10,
+          "inventory": []
+        },
+        "currentLocationId": 160,
+        "currentEncounter": null,
+        "activeQuests": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "username": "Tejas",
+      "password": "$2b$10$k5Yl2JNDVfYe2EJ6.IT1BORwfvdvDHfvc0slF.lEpe6BLrwQGnTqa",
+      "gameState": {
+        "player": {
+          "hp": 70,
+          "gold": 30,
+          "inventory": [
+            {
+              "id": 2,
+              "name": "Old Sword",
+              "description": "A rusty but serviceable sword."
+            }
+          ]
+        },
+        "currentLocationId": 300,
+        "currentEncounter": null,
+        "activeQuests": [
+          {
+            "questId": 10,
+            "id": 10,
+            "title": "The Shadow Amulet",
+            "description": "Find the source of the spreading darkness.",
+            "objectives": [
+              {
+                "type": "collect",
+                "targetId": 7,
+                "targetName": "Shadow Amulet",
+                "total": 1,
+                "current": 0
+              }
+            ],
+            "reward": {
+              "gold": 250
+            },
+            "status": "active"
+          }
+        ]
+      }
+    },
+    {
+      "username": "Vinay",
+      "password": "$2b$10$Go1n5itjXBwPrn4IgRKM7u7ctUKbBeD12LSMrJ10elBEABtiOePLy",
+      "gameState": null
+    },
+    {
+      "username": "Vinay ",
+      "password": "$2b$10$5Xf7J38Js8Gm1tCpVOZUVeylfOw4T8/aCkAq/E2/OUMITEiYLHKve",
+      "gameState": null
+    }
+  ]
+}

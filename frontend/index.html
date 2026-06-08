@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadow of Oakhaven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="auth-container">
+        <h1>Shadows Of Oakhaven</h1>
+        <div id="auth-form">
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button id="login-button">Login</button>
+            <button id="register-button">Register</button>
+            <p id="auth-message"></p>
+        </div>
+    </div>
+
+    <div id="game-container" style="display: none;">
+        <div id="game-content">
+            <h1 id="location-title"></h1>
+            <p id="game-text"></p>
+            <div id="choices-container"></div>
+        </div>
+        <div id="sidebar">
+            <h2 id="welcome-message"></h2>
+            <hr>
+            <h2>Player Stats</h2>
+            <div id="player-stats">
+                <p><strong>HP:</strong> <span id="player-hp">100</span></p>
+                <p><strong>Gold:</strong> <span id="player-gold">10</span></p>
+            </div>
+            <hr>
+            <h2>Inventory</h2>
+            <div id="inventory-container"><ul id="inventory-list"></ul></div>
+            <hr>
+            <h2>Quest Log</h2>
+            <div id="quest-log"></div>
+            <hr>
+            <h2>Game Actions</h2>
+            <div id="game-actions">
+                <button id="save-button">Save Game</button>
+                <button id="logout-button">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
